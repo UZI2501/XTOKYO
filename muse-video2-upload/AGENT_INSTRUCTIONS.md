@@ -3,7 +3,8 @@
 ## まずこのまま渡す用プロンプト
 
 ```
-このGitリポジトリ（ブランチ v5）をcloneし、muse-video2-upload/AGENT_INSTRUCTIONS.md を読んで手順通り実行してください。
+git clone -b v5 https://github.com/UZI2501/XTOKYO.git xtokyo-video
+を実行してcloneし、xtokyo-video/muse-video2-upload/AGENT_INSTRUCTIONS.md を読んで手順通り実行してください（clone直下が作業時の quartz/ フォルダに相当し、content/ と muse-video2-upload/ がトップにあります）。
 成果物は30秒プロモ広告（16:9, 720p）のMP4です。生成には Muse Video 2（muse-video-2.0、reference-to-video）を使い、
 プロンプト本体は content/deliverables/プロモ広告.md の「Muse Video 2 生成プロンプト集」セクションのコードブロックをそのまま使ってください。
 参照画像は muse-video2-upload/clip1〜clip5/ 内のファイルをファイル名順に添付してください（@Image番号に対応）。
@@ -13,8 +14,10 @@ Clip1を先に生成し、樋口の声サンプルを抽出して Clip2・Clip3 
 
 ## 1. 前提・環境
 
-- リポジトリ: `https://github.com/UZI2501/XTOKYO.git`、ブランチ `v5`
+- リポジトリ: `https://github.com/UZI2501/XTOKYO.git`、ブランチ `v5`（cloneコマンドは上の渡す用プロンプト参照）
+- clone後の構成: リポジトリ直下に `content/` と `muse-video2-upload/` がある（作業環境での `quartz/` プレフィックスはclone後は不要）。親ワークスペース直下の `raw/`・台本元素材・`CLAUDE.md` はこのリポジトリには含まれないが、生成に必要なプロンプト・画像・手順はこのリポジトリ内に全て揃っている
 - 生成モデル: Muse Video 2（`muse-video-2.0`）。Runway / fal / Meta API のいずれでも可（設定は全部共通：720pのみ、24fps）
+- 生成アクセス: あなたの実行環境に Muse Video 2 へのアクセス（Meta APIキー（環境変数 `MODEL_API_KEY`）または Runway / fal のアカウント）がある前提です。アクセスがない場合は、MP4を捏造せず、不足しているアクセス手段を報告して終了してください
 - 全Clip共通設定: `ratio=16:9`（1280x720）、`resolution=720p`
 - プロンプト原文とチェックリストの正本: `content/deliverables/プロモ広告.md`（92行目以降）
 - 参照画像の正本: `content/` 直下のキャラ画像。アップロード用のリネーム版は `muse-video2-upload/clip{番号}/`（対応表は同フォルダの `README.md`、再生成は `regenerate_upload_images.py`）
