@@ -2,11 +2,11 @@
   {
     "clip": "clip1",
     "image_tag": "@Image1",
-    "source_file": "樋口（青年期）.jpeg",
+    "source_file": "樋口（パーカー）.jpg",
     "upload_file": "clip1_image1_higuchi.jpg",
-    "width": 1024,
-    "height": 1024,
-    "bytes": 547168,
+    "width": 1536,
+    "height": 2752,
+    "bytes": 916328,
     "format": "JPEG"
   },
   {
@@ -32,11 +32,11 @@
   {
     "clip": "clip2",
     "image_tag": "@Image1",
-    "source_file": "樋口（青年期）.jpeg",
+    "source_file": "樋口（パーカー）.jpg",
     "upload_file": "clip2_image1_higuchi.jpg",
-    "width": 1024,
-    "height": 1024,
-    "bytes": 547168,
+    "width": 1536,
+    "height": 2752,
+    "bytes": 916328,
     "format": "JPEG"
   },
   {
@@ -102,11 +102,11 @@
   {
     "clip": "clip3",
     "image_tag": "@Image1",
-    "source_file": "樋口（青年期）.jpeg",
+    "source_file": "樋口（パーカー）.jpg",
     "upload_file": "clip3_image1_higuchi.jpg",
-    "width": 1024,
-    "height": 1024,
-    "bytes": 547168,
+    "width": 1536,
+    "height": 2752,
+    "bytes": 916328,
     "format": "JPEG"
   },
   {

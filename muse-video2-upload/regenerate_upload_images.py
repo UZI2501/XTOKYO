@@ -9,12 +9,12 @@ DST = str(Path(__file__).resolve().parent)
 
 MAPPING = {
     "clip1": [
-        (1, "樋口（青年期）.jpeg", "clip1_image1_higuchi.jpg"),
+        (1, "樋口（パーカー）.jpg", "clip1_image1_higuchi.jpg"),
         (2, "白鳥.png", "clip1_image2_shiratori.png"),
         (3, "蛯沢.jpg", "clip1_image3_ebisawa.jpg"),
     ],
     "clip2": [
-        (1, "樋口（青年期）.jpeg", "clip2_image1_higuchi.jpg"),
+        (1, "樋口（パーカー）.jpg", "clip2_image1_higuchi.jpg"),
         (2, "伊藤.png", "clip2_image2_ito.png"),
         (3, "もっさん（完全体） 1.png", "clip2_image3_mossan_present.png"),
         (4, "柴崎.png", "clip2_image4_shibazaki.png"),
@@ -23,7 +23,7 @@ MAPPING = {
         (7, "猛者の梶原（もっさん）.png", "clip2_image7_mossan_prime.png"),
     ],
     "clip3": [
-        (1, "樋口（青年期）.jpeg", "clip3_image1_higuchi.jpg"),
+        (1, "樋口（パーカー）.jpg", "clip3_image1_higuchi.jpg"),
         (2, "栗田（菅田将暉）.png", "clip3_image2_kurita.png"),
         (3, "伊藤.png", "clip3_image3_ito.png"),
     ],
