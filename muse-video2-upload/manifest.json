@@ -1,0 +1,142 @@
+[
+  {
+    "clip": "clip1",
+    "image_tag": "@Image1",
+    "source_file": "樋口（青年期）.jpeg",
+    "upload_file": "clip1_image1_higuchi.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 547168,
+    "format": "JPEG"
+  },
+  {
+    "clip": "clip1",
+    "image_tag": "@Image2",
+    "source_file": "白鳥.png",
+    "upload_file": "clip1_image2_shiratori.png",
+    "width": 928,
+    "height": 1120,
+    "bytes": 1455110,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip1",
+    "image_tag": "@Image3",
+    "source_file": "蛯沢.jpg",
+    "upload_file": "clip1_image3_ebisawa.jpg",
+    "width": 912,
+    "height": 1163,
+    "bytes": 144947,
+    "format": "JPEG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image1",
+    "source_file": "樋口（青年期）.jpeg",
+    "upload_file": "clip2_image1_higuchi.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 547168,
+    "format": "JPEG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image2",
+    "source_file": "伊藤.png",
+    "upload_file": "clip2_image2_ito.png",
+    "width": 476,
+    "height": 730,
+    "bytes": 562480,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image3",
+    "source_file": "もっさん（完全体） 1.png",
+    "upload_file": "clip2_image3_mossan_present.png",
+    "width": 647,
+    "height": 699,
+    "bytes": 737474,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image4",
+    "source_file": "柴崎.png",
+    "upload_file": "clip2_image4_shibazaki.png",
+    "width": 912,
+    "height": 1176,
+    "bytes": 1721265,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image5",
+    "source_file": "KOMATU.png",
+    "upload_file": "clip2_image5_komatsu.png",
+    "width": 745,
+    "height": 704,
+    "bytes": 781218,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image6",
+    "source_file": "館山.png",
+    "upload_file": "clip2_image6_tateyama.png",
+    "width": 960,
+    "height": 1088,
+    "bytes": 1500491,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip2",
+    "image_tag": "@Image7",
+    "source_file": "猛者の梶原（もっさん）.png",
+    "upload_file": "clip2_image7_mossan_prime.png",
+    "width": 832,
+    "height": 1248,
+    "bytes": 1891676,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip3",
+    "image_tag": "@Image1",
+    "source_file": "樋口（青年期）.jpeg",
+    "upload_file": "clip3_image1_higuchi.jpg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 547168,
+    "format": "JPEG"
+  },
+  {
+    "clip": "clip3",
+    "image_tag": "@Image2",
+    "source_file": "栗田（菅田将暉）.png",
+    "upload_file": "clip3_image2_kurita.png",
+    "width": 955,
+    "height": 1120,
+    "bytes": 1829855,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip3",
+    "image_tag": "@Image3",
+    "source_file": "伊藤.png",
+    "upload_file": "clip3_image3_ito.png",
+    "width": 476,
+    "height": 730,
+    "bytes": 562480,
+    "format": "PNG"
+  },
+  {
+    "clip": "clip5",
+    "image_tag": "@Image1",
+    "source_file": "白鳥.png",
+    "upload_file": "clip5_image1_shiratori.png",
+    "width": 928,
+    "height": 1120,
+    "bytes": 1455110,
+    "format": "PNG"
+  }
+]
